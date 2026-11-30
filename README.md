@@ -1,4 +1,4 @@
-# Gestion des apprenants
+# Plateforme universitaire des apprenants
 
 Application web pour gérer une liste d'apprenants.
 
