@@ -1,4 +1,4 @@
-# Gestion des apprenants
+# Application de suivi académique
 
 Application web pour gérer une liste d'apprenants.
 
