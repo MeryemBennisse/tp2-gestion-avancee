@@ -23,3 +23,4 @@ function ajouterapprenant() {
 function supprimerapprenant(bouton) {
   bouton.parentElement.remove();
 }
+// TODO inutile ajoute par erreur
